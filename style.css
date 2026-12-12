@@ -134,3 +134,32 @@ body {
 .secondary-button:hover {
     background-color: #E9DDE0;
 }
+
+/* ABOUT SECTION */
+
+.about-section {
+    max-width: 850px;
+    margin: 100px auto;
+    padding: 60px 25px;
+}
+
+.section-label {
+    color: #B58B9D;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.about-section h2 {
+    font-size: 36px;
+    margin-bottom: 25px;
+    color: #432638;
+}
+
+.about-section p:not(.section-label) {
+    color: #624C55;
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 20px;
+}
