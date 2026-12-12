@@ -289,7 +289,6 @@ body {
     height: auto;
     border-radius: 7px;
     margin-bottom: 22px;
-    transition: opacity 0.3s ease;
 }
 
 .project-image:hover {
