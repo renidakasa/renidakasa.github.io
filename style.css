@@ -1,0 +1,136 @@
+
+/* GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #FAF6F0;
+    color: #432638;
+    font-family: 'Inter', sans-serif;
+}
+
+
+/* NAVIGATION BAR */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+.logo {
+    color: #432638;
+    font-family: 'DM Serif Display', serif;
+    font-size: 25px;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: #75465F;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #432638;
+}
+
+
+/* HOMEPAGE INTRODUCTION */
+
+.hero {
+    max-width: 900px;
+    margin: 145px auto;
+    padding: 0 25px;
+}
+
+.professional-title {
+    color: #946D80;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: 'DM Serif Display', serif;
+    font-size: 64px;
+    font-weight: 400;
+    margin-bottom: 18px;
+}
+
+.technical-skills {
+    color: #75465F;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    margin-bottom: 35px;
+}
+
+.tagline {
+    font-family: 'DM Serif Display', serif;
+    font-size: 30px;
+    font-weight: 400;
+    color: #75465F;
+    margin-bottom: 20px;
+}
+
+.introduction {
+    color: #624C55;
+    font-size: 16px;
+    line-height: 1.9;
+    max-width: 720px;
+}
+
+
+/* BUTTONS */
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 35px;
+}
+
+.button {
+    padding: 14px 24px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.primary-button {
+    background-color: #75465F;
+    color: white;
+}
+
+.primary-button:hover {
+    background-color: #432638;
+}
+
+.secondary-button {
+    border: 1px solid #75465F;
+    color: #75465F;
+}
+
+.secondary-button:hover {
+    background-color: #E9DDE0;
+}
