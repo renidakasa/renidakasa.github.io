@@ -509,3 +509,64 @@ body {
     }
 
 }
+
+
+/* TABLET RESPONSIVENESS */
+@media (max-width: 900px) {
+    .project-grid,
+    .skills-grid,
+    .education-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero h1 {
+        font-size: 50px;
+    }
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 600px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .hero {
+        margin: 80px auto;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .tagline {
+        font-size: 25px;
+    }
+
+    .project-grid,
+    .skills-grid,
+    .education-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-buttons,
+    .contact-links {
+        flex-wrap: wrap;
+    }
+
+    .about-section,
+    .projects-section,
+    .skills-section,
+    .background-section,
+    .contact-section {
+        margin: 50px auto;
+        padding: 40px 20px;
+    }
+}
