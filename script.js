@@ -1,14 +1,20 @@
-const text = "Hello, I'm Renida Kasa.";
-const typingElement = document.getElementById("typing-text");
+document.addEventListener("DOMContentLoaded", function () {
 
-let index = 0;
+    const message = "Hello, I'm Renida Kasa.";
+    const typingElement = document.getElementById("typing-text");
 
-function typeText() {
-    if (index < text.length) {
-        typingElement.textContent += text.charAt(index);
-        index++;
-        setTimeout(typeText, 90);
+    let index = 0;
+
+    function typeText() {
+        if (index < message.length) {
+            typingElement.textContent += message.charAt(index);
+            index++;
+            setTimeout(typeText, 90);
+        }
     }
-}
 
-typeText();
+    if (typingElement) {
+        typeText();
+    }
+
+});
