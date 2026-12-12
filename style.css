@@ -413,3 +413,32 @@ body {
     }
 }
 
+/* CONTACT SECTION */
+
+.contact-section {
+    max-width: 850px;
+    margin: 100px auto;
+    padding: 80px 25px;
+    text-align: center;
+}
+
+.contact-section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #432638;
+}
+
+.contact-intro {
+    max-width: 620px;
+    margin: 0 auto 35px;
+    color: #624C55;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.contact-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
