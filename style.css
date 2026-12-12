@@ -570,3 +570,23 @@ body {
         padding: 40px 20px;
     }
 }
+
+
+/* TYPING ANIMATION */
+
+.cursor {
+    display: inline-block;
+    color: #75465F;
+    margin-left: 4px;
+    animation: blink 0.8s infinite;
+}
+
+@keyframes blink {
+    0%, 50% {
+        opacity: 1;
+    }
+
+    51%, 100% {
+        opacity: 0;
+    }
+}
